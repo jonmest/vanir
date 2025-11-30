@@ -1,0 +1,3 @@
+let five = 5;
+fn add x y = x + y;
+add(add(5, 10), 38)
